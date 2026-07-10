@@ -1,0 +1,31 @@
+{
+    "name": "Movement",
+    "rootNamespace": "",
+    "references": [
+        "GUID:734d92eba21c94caba915361bd5ac177",
+        "GUID:fba13774ff4078041871f6741c062151",
+        "GUID:d8b63aba1907145bea998dd612889d6b",
+        "GUID:6bfefdf09ee6431fae75a6f5e06a0e89",
+        "GUID:63afb046c8423dd448ae7aba042ea63d",
+        "GUID:2665a8d13d1b3f18800f46e256720795",
+        "GUID:a5baed0c9693541a5bd947d336ec7659",
+        "GUID:e0cd26848372d4e5c891c569017e11f1",
+        "GUID:e00140a815de944528348782854abe39",
+        "GUID:8819f35a0fc84499b990e90a4ca1911f",
+        "GUID:16d41db7dd7785f4887fad6b4f367b56",
+        "GUID:78bae52a3d40be04386ec6a7662a3ba8",
+        "GUID:42cd41f19aa358b439b01ccdb50516a0",
+        "GUID:08fafeb1075c34f4e9d6648112e64ab0",
+        "GUID:e3b01d61eba78934b9df1125da1d35e3",
+        "AgentActions.SystemGroups"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

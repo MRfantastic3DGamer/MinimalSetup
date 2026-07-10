@@ -1,0 +1,8 @@
+{
+  "name": "com.agentactions.authoring-catalogs",
+  "displayName": "Agent Actions Authoring Catalogs",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Shared catalog-backed PropertyAttribute markers and editor dropdown infrastructure for Agent Actions.",
+  "type": "library"
+}
